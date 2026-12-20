@@ -99,7 +99,7 @@ The main objective of this project is to understand and implement the complete M
 
 ## 🖥️ Application Screenshot
 
-![Student Performance Prediction Dashboard](screenshots/dashboard.png)
+![Student Performance Prediction Dashboard](screenshots/dashboard.png.png)
 
 ## 👨‍💻 Author
 
