@@ -5,9 +5,7 @@ A Machine Learning project that predicts students' final marks based on their st
 ## 📌 Project Overview
 
 The Student Performance Prediction System is a beginner-friendly Machine Learning project developed using Python.
-
 It uses student academic data to train a Linear Regression model and predict final marks based on three input features.
-
 The project also includes an interactive web dashboard built with Streamlit.
 
 ## 🚀 Features
