@@ -97,6 +97,10 @@ Note: This project uses a small, illustrative dataset of 15 records. Its evaluat
 
 The main objective of this project is to understand and implement the complete Machine Learning workflow, including data preprocessing, model training, prediction, evaluation, and deployment through a web application.
 
+## 🖥️ Application Screenshot
+
+![Student Performance Prediction Dashboard](screenshots/dashboard.png)
+
 ## 👨‍💻 Author
 
 **Swarup**
