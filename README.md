@@ -102,6 +102,7 @@ The main objective of this project is to understand and implement the complete M
 
 ![Student Performance Prediction Dashboard](dashboard.png)
 
+
 ## 👨‍💻 Author
 
 **Swarup**
