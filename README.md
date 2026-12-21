@@ -102,6 +102,12 @@ The main objective of this project is to understand and implement the complete M
 
 ![Student Performance Prediction Dashboard](dashboard.png)
 
+## 🚀 Live Demo
+
+Try the deployed application here:
+
+[Student Performance Prediction Dashboard](https://student-performance-prediction-jmthssamgpdviuaxeq53qt.streamlit.app/)
+
 
 ## 👨‍💻 Author
 
