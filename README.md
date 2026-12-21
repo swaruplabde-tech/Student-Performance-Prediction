@@ -52,6 +52,7 @@ Student-Performance-Prediction/
 ├── student_data.csv
 ├── requirements.txt
 ├── README.md
+├── dashboard.png
 └── .gitignore
 ```
 
